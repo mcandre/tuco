@@ -56,7 +56,7 @@ Prior art, personal plugs, and tools for developing portable applications (inclu
 * [goreleaser](https://goreleaser.com/) - opinionated Go multiplexer
 * [mcandre/chiri](https://github.com/mcandre/chiri) - crossplatform package generator
 * [mcandre/crit](https://github.com/mcandre/crit) - Rust multiplexer
-* [mcandre/curlgen](https://mcandre.github.io/curlgen/) - a curl install command generator
+* [mcandre/curlgen](https://mcandre.github.io/curlgen/) - curl install command generator
 * [tree](https://en.wikipedia.org/wiki/Tree_(command)) - an CLI file manager
 * [xgo](https://github.com/techknowlogick/xgo) - cGo multiplexer
 
