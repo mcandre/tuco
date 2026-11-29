@@ -54,8 +54,9 @@ tuco automates more low level steps involved in managing crosscompilation for Go
 Prior art, personal plugs, and tools for developing portable applications (including non-Go projects)!
 
 * [goreleaser](https://goreleaser.com/) - opinionated Go multiplexer
+* [mcandre/chiri](https://github.com/mcandre/chiri) - crossplatform package generator
 * [mcandre/crit](https://github.com/mcandre/crit) - Rust multiplexer
-* [mcandre/rockhopper](https://github.com/mcandre/rockhopper) - OS package multiplexer
+* [mcandre/curlgen](https://mcandre.github.io/curlgen/) - a curl install command generator
 * [tree](https://en.wikipedia.org/wiki/Tree_(command)) - an CLI file manager
 * [xgo](https://github.com/techknowlogick/xgo) - cGo multiplexer
 
